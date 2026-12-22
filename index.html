@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ko" translate="no" class="notranslate">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google" content="notranslate">
+  <title>Siyeon Park — Archive</title>
+
+  <meta name="robots" content="All">
+  <meta name="Yeti" content="index, follow">
+  <meta name="Yeti" content="All">
+  <meta name="googlebot" content="All">
+  <meta name="googlebot" content="index, follow">
+  <meta name="daum" content="All">
+  <meta name="daum" content="index, follow">
+  <meta name="title" content="웹디자이너 - 박시연 포트폴리오">
+  <meta name="description" content="웹디자이너 박시연입니다. 포트폴리오 방문을 환영">
+  <meta name="keywords" content="웹디자이너, 웹퍼블리셔, 대구 디자이너">
+  <meta name="author" content="박시연">
+  <meta name="content-language" content="kr">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Siyeon - Archive">
+  <meta property="og:title" content="Siyeon - Archive">
+  <meta property="og:description" content="A little archive of things I make.">
+  <meta property="og:image" content="images/로고1.png">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="300">
+
+  <link rel="stylesheet" href="style.css?v=mobile3">
+  <script src="script.js?v=mobile3"></script>
+  <link rel="icon" href="./favicon-a-plus.ico">
+</head>
+
+<body>
+  <!-- 인트로 -->
+  <button id="opening" type="button" aria-label="인트로 건너뛰기">
+    <span class="folio">PERSONAL ARCHIVE</span>
+    <span class="skip">SKIP ↗</span>
+    <span class="disciplines">DESIGN &nbsp; / &nbsp; WEB &nbsp; / &nbsp; FILM</span>
+    <span class="mobile-intro-name" aria-hidden="true"></span>
+    <span class="stroke"></span>
+  </button>
+
+  <!-- 메인 페이지 -->
+  <main class="stage">
+    <header>
+      <span>
+        SELECTED WORKS<br>
+        Design / Web / Film<br>
+        Daegu, Korea
+      </span>
+
+      <nav>
+        <button id="aboutToggle" aria-expanded="false" aria-controls="aboutCopy">
+          About
+        </button>
+      </nav>
+    </header>
+
+    <button type="button" class="name" id="replayIntro" title="인트로 다시 보기" aria-label="siyeon p. 인트로 다시 보기">siyeon
+      p.</button>
+
+    <!-- 작업물 썸네일 -->
+    <button class="work b" data-i="0" aria-label="Melon">
+      <div class="work-label"><span class="work-number">{01}</span><span class="mobile-melon-title">Melon</span></div>
+      <div class="art">
+        <img decoding="async" class="piece" src="images/melon-cover.webp" alt="" draggable="false" width="1516"
+          height="926">
+      </div>
+    </button>
+
+    <button class="work c" data-i="1">
+      <div class="work-label"><span class="work-number">{02}</span><span class="work-title">Emoticons</span></div>
+      <div class="art">
+        <img decoding="async" class="piece" src="images/emoticons-cover.webp" alt="" draggable="false" width="584"
+          height="285">
+      </div>
+    </button>
+
+    <button class="work d" data-i="2">
+      <div class="work-label"><span class="work-number">{03}</span><span class="work-title">Wedding</span></div>
+      <div class="art">
+        <img decoding="async" class="piece" src="images/wedding-cover.webp" alt="" draggable="false" width="593"
+          height="363">
+      </div>
+    </button>
+
+    <button class="work e" data-i="3">
+      <div class="work-label"><span class="work-number">{04}</span><span class="work-title">Christmas Market</span>
+      </div>
+      <div class="art">
+        <img decoding="async" class="piece" src="images/christmas-cover.webp" alt="" draggable="false" width="626"
+          height="624">
+      </div>
+    </button>
+
+    <div class="archive-note">
+      VISUAL RECORDS / 004<br>
+      DESIGN · DIGITAL · MOVING IMAGE
+    </div>
+
+    <!-- 작업물 인덱스 -->
+    <div class="index">
+      <div class="index-label">INDEX <span>01—04</span></div>
+
+      <button data-i="0">
+        <span>Melon<span class="index-type">Web design</span></span>
+        <span>{01}</span>
+      </button>
+
+      <button data-i="1">
+        <span>Emoticons<span class="index-type">Illustration</span></span>
+        <span>{02}</span>
+      </button>
+
+      <button data-i="2">
+        <span>Wedding<span class="index-type">Film editing</span></span>
+        <span>{03}</span>
+      </button>
+
+      <button data-i="3">
+        <span>Christmas Market<span class="index-type">Editorial design</span></span>
+        <span>{04}</span>
+      </button>
+    </div>
+
+    <div class="foot">
+      PERSONAL ARCHIVE<br>
+      Selected works
+    </div>
+
+    <!-- 연락처 -->
+    <div class="contact">
+      CONTACT<br>
+      <a id="gmailCompose" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=bsiyeon003%40gmail.com"
+        target="_blank" rel="noopener noreferrer" title="Gmail에서 메일 작성 · bsiyeon003@gmail.com">Email</a> /
+      <a href="https://www.instagram.com/yee0onn/" target="_blank" rel="noopener noreferrer">Instagram</a> /
+      <a href="https://blog.naver.com/yaeong_zip" target="_blank" rel="noopener noreferrer">Blog</a>
+
+      <div id="otherMail" hidden>
+        <span>bsiyeon003@gmail.com</span>
+        <a href="mailto:bsiyeon003@gmail.com" lang="ko">기본 메일 앱에서 열기 ↗</a>
+        <button type="button" aria-label="닫기">×</button>
+      </div>
+    </div>
+
+    <!-- About -->
+    <div id="aboutCopy" class="about-copy" lang="ko" aria-hidden="true">
+      <h1>박시연 <span>Siyeon Park</span></h1>
+      <p class="disc">Graphic Design / Web Design / Video Editing</p>
+
+      <p>같은 이미지도 글자의 모양이나 색, 움직임에 따라 전혀 다르게 느껴지는 게 재미있어요.</p>
+      <p>작업할 때는 여러 가지 표현을 시도해 봐요. 글자 사이의 간격이나 장면이 바뀌는 타이밍처럼 작업마다 고유한 분위기를 만드는 작은 차이를 찾는 걸 좋아해요.</p>
+      <p>이곳에 제가 만든 작업과 그 과정에서 배운 것들을 모아두었어요.</p>
+
+      <div class="profile">
+        <span class="info-label">Location</span>
+        <span class="info-value">Daegu, Korea</span>
+
+        <span class="info-label">Tools</span>
+        <span class="info-value">Photoshop, Illustrator, Figma, Premiere Pro</span>
+
+        <span class="info-label">Code</span>
+        <span class="info-value">HTML, CSS, JavaScript</span>
+
+        <span class="info-label">Interests</span>
+        <span class="info-value">Typography, Editorial Design, Motion</span>
+      </div>
+    </div>
+  </main>
+
+  <!-- 작업물 상세 페이지 -->
+  <div class="project" aria-label="Project detail">
+    <nav>
+      <button id="back">← Back to index</button>
+      <span id="number"></span>
+    </nav>
+
+    <!-- Melon -->
+    <div id="melonDetail" aria-label="Melon web redesign">
+      <div class="mel-head">
+        <div>
+          <h2>Melon</h2>
+          <span class="project-type">WEB REDESIGN</span>
+        </div>
+
+        <a id="melVisit" target="_blank" rel="noopener noreferrer" hidden>Visit Website ↗</a>
+      </div>
+
+      <div class="work-copy" lang="ko">
+        <p>
+          <span>새로운 음악을 발견하는 즐거움에 초점을 맞춰 멜론 웹사이트를 리디자인했습니다.</span>
+          <span>그라데이션 배경 위에 앨범 카드를 입체적으로 배치하고, 장르별 탭으로 원하는 곡을 쉽게 찾도록 구성했습니다.</span>
+        </p>
+        <div class="work-info">
+          <span class="work-info-label">팀 프로젝트 · 3인</span>
+          <span>HTML · CSS · JavaScript · Swiper</span>
+        </div>
+      </div>
+
+      <div id="melFrame" lang="ko">
+        <div class="gallery-item">
+          <div class="gallery-caption"><span class="caption-number">{01}</span> 메인 화면</div>
+          <div class="mel-image">
+            <img loading="eager" decoding="async" src="images/melon-screen.webp" alt="멜론 리디자인 메인 화면">
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-caption"><span class="caption-number">{02}</span> 아티스트와 스트리밍 통계</div>
+          <div class="mel-image">
+            <img loading="eager" decoding="async" src="images/melon-stats.webp" alt="멜론 리디자인 아티스트와 스트리밍 통계">
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-caption"><span class="caption-number">{03}</span> 장르별 음악 탐색</div>
+          <div class="mel-image">
+            <img loading="eager" decoding="async" src="images/melon-search.webp" alt="멜론 리디자인 장르별 음악 탐색">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Emoticons -->
+    <div id="emojiDetail" aria-label="이모티콘 작업 모음">
+      <div class="mel-head">
+        <div>
+          <h2>Emoticons</h2>
+          <span class="project-type">CHARACTER ILLUSTRATION</span>
+        </div>
+      </div>
+
+      <div class="work-copy" lang="ko">
+        <p>
+          <span>세 편의 애니메이션에 등장하는 캐릭터를 이모티콘 27종으로 그렸습니다.</span>
+          <span>얼굴 윤곽과 선의 굵기는 통일하고, 눈매와 머리 모양에 각 캐릭터의 개성을 담았습니다.</span>
+        </p>
+        <div class="work-info">
+          <span class="work-info-label">개인 작업</span>
+          <span>캐릭터 27종 · 작품별 시트 3장</span>
+        </div>
+      </div>
+
+      <div id="emojiGallery" lang="ko">
+        <div class="gallery-item collection">
+          <div class="gallery-caption">캐릭터 이모티콘 전체 시트 <span class="caption-number">27종</span></div>
+          <img loading="eager" decoding="async" src="images/emoticons-01.webp" width="1024" height="1536"
+            alt="오란고교, 원피스, 나의 히어로 아카데미아 캐릭터 27종">
+        </div>
+
+        <div class="sheets">
+          <div class="gallery-item">
+            <div class="gallery-caption">오란고교 사교클럽 <span class="caption-number">7종</span></div>
+            <img loading="eager" decoding="async" src="images/emoticons-02.webp" width="1075" height="1463"
+              alt="오란고교 사교클럽 배너와 이모티콘">
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-caption">원피스 <span class="caption-number">10종</span></div>
+            <img loading="eager" decoding="async" src="images/emoticons-03.webp" width="1000" height="1360"
+              alt="원피스 배너와 이모티콘">
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-caption">나의 히어로 아카데미아 <span class="caption-number">10종</span></div>
+            <img loading="eager" decoding="async" src="images/emoticons-04.webp" width="1000" height="1360"
+              alt="나의 히어로 아카데미아 배너와 이모티콘">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- JavaScript에서 내용을 넣는 영역 -->
+    <div class="hero"></div>
+    <h1></h1>
+    <div class="meta"><span>SELECTED WORK</span></div>
+    <p></p>
+
+    <!-- Wedding -->
+    <div class="film-caption">
+      <div>
+        <h2>The Wedding</h2>
+
+        <div class="work-copy" lang="ko">
+          <p>
+            <span>두 사람의 표정과 눈빛을 중심으로 결혼식의 설렘을 담았습니다.</span>
+            <span>Maroon 5의 〈Sugar〉 리듬에 맞춰 장면을 전환하고, 따뜻한 색감으로 그날의 분위기를 살렸습니다.</span>
+          </p>
+          <div class="work-info">
+            <span class="work-info-label">개인 작업</span>
+            <span>Adobe Premiere Pro</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="film-info">
+        <span class="info-label">MUSIC</span>
+        <span class="info-value">Maroon 5 — Sugar</span>
+
+        <span class="info-label">EDITING</span>
+        <span class="info-value" lang="ko">박시연</span>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- 영상 보관 영역 -->
+  <div id="store" hidden>
+    <video controls playsinline preload="metadata" poster="images/wedding-poster.webp" src="video/wedding.mp4"
+      aria-label="The Wedding — 박시연 편집"></video>
+  </div>
+</body>
+
+</html>
